@@ -1,0 +1,45 @@
+BR ID,FR ID,User Story ID,Acceptance Criteria IDs,Implementing class/file,Test (class/method or "none"),Status
+BR-01,FR-1.1,US-001,US-001.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.1,US-002,US-002.AC-1; US-002.AC-2,src/main/resources/templates/apy.html,none,Implemented; untested
+BR-01,FR-1.1,US-003,US-003.AC-1; US-003.AC-2,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.1,US-004,US-004.AC-1,com.example.demo.model.apyForm,none,Not built
+BR-01,FR-1.2,US-005,US-005.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.2,US-006,US-006.AC-1,src/main/resources/templates/pmjjby.html,none,Implemented; untested
+BR-01,FR-1.2,US-007,US-007.AC-1,com.example.demo.model.pmjjbyForm,none,Implemented; untested
+BR-01,FR-1.3,US-008,US-008.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.3,US-009,US-009.AC-1,src/main/resources/templates/pmsby.html,none,Not built
+BR-01,FR-1.4,US-010,US-010.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.4,US-011,US-011.AC-1; US-011.AC-2,src/main/resources/templates/kvp.html; com.example.demo.service.KvpService,none,Implemented; untested
+BR-01,FR-1.5,US-012,US-012.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.5,US-013,US-013.AC-1,com.example.demo.service.PmmyService,none,Implemented; untested
+BR-01,FR-1.6,US-014,US-014.AC-1; US-014.AC-2,src/main/resources/templates/dashboard.html; com.example.demo.controller.AuthController,none,Implemented; untested
+BR-01,FR-1.6,US-015,US-015.AC-1,src/main/resources/templates/dashboard.html,none,Implemented; untested
+BR-01,FR-1.6,US-016,US-016.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-02,FR-2.1,US-017,US-017.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-02,FR-2.1,US-018,US-018.AC-1,src/main/resources/templates/approver_dashboard.html,none,Implemented; untested
+BR-02,FR-2.2,US-019,US-019.AC-1; US-019.AC-2,com.example.demo.service.ApyService; com.example.demo.service.PmjjbyService,none,Implemented; untested
+BR-02,FR-2.2,US-020,US-020.AC-1,com.example.demo.service.ApyService,none,Implemented; untested
+BR-02,FR-2.3,US-021,US-021.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-02,FR-2.3,US-022,US-022.AC-1; US-022.AC-2,src/main/resources/templates/approver_dashboard.html,none,Implemented; untested
+BR-02,FR-2.3,US-023,US-023.AC-1; US-023.AC-2,src/main/resources/templates/approver_dashboard.html,none,Implemented; untested
+BR-03,FR-3.1,US-024,US-024.AC-1,com.example.demo.controller.AdminController; com.example.demo.model.FormConfig,none,Implemented; untested
+BR-03,FR-3.1,US-025,US-025.AC-1,com.example.demo.controller.AdminController,none,Implemented; untested
+BR-03,FR-3.1,US-026,US-026.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-03,FR-3.2,US-027,US-027.AC-1,com.example.demo.controller.AdminController,none,Implemented; untested
+BR-03,FR-3.2,US-028,US-028.AC-1,com.example.demo.controller.AdminController,none,Implemented; untested
+BR-03,FR-3.3,US-029,US-029.AC-1; US-029.AC-2,com.example.demo.controller.AdminController; com.example.demo.service.EmailService,none,Implemented; untested
+BR-03,FR-3.3,US-030,US-030.AC-1,com.example.demo.controller.AdminController,none,Implemented; untested
+BR-03,FR-3.3,US-031,US-031.AC-1; US-031.AC-2,com.example.demo.controller.AdminController,none,Implemented; untested
+BR-03,FR-3.4,US-032,US-032.AC-1,com.example.demo.controller.AdminController; com.example.demo.model.SystemNotification,none,Implemented; untested
+BR-04,FR-4.1,US-033,US-033.AC-1,src/main/resources/templates/manager_dashboard.html; com.example.demo.controller.ManagerController,none,Implemented; untested
+BR-04,FR-4.1,US-034,US-034.AC-1,com.example.demo.service.AnalyticsService; com.example.demo.repository.UserRepository,"AnalyticsBenchmarkTest.testSeededParityAndBenchmark; AnalyticsParityTest.testDuplicateUsernameLowerIdWins; AnalyticsParityTest.testDuplicateUsernameNullBranchWins; AnalyticsParityTest.testNullOrUnmatchedSubmittedByIgnored; AnalyticsParityTest.testEqualTotalsOrderedByBranchNameAsc",Verified
+BR-04,FR-4.2,US-035,US-035.AC-1,com.example.demo.service.ExportService; com.example.demo.controller.ManagerController,none,Implemented; untested
+BR-04,FR-4.2,US-036,US-036.AC-1,com.example.demo.service.ExportService; com.example.demo.controller.ManagerController,none,Implemented; untested
+BR-05,FR-5.1,US-037,US-037.AC-1,com.example.demo.config.SecurityConfig; com.example.demo.controller.AuthController,none,Implemented; untested
+BR-05,FR-5.1,US-038,US-038.AC-1,src/main/resources/templates/login.html,none,Implemented; untested
+BR-05,FR-5.1,US-039,US-039.AC-1; US-039.AC-2,com.example.demo.config.SecurityConfig,none,Implemented; untested
+BR-05,FR-5.2,US-040,US-040.AC-1,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-05,FR-5.2,US-041,US-041.AC-1; US-041.AC-2,com.example.demo.controller.AuthController,none,Implemented; untested
+BR-05,FR-5.3,US-042,US-042.AC-1,com.example.demo.controller.PasswordResetController; com.example.demo.service.OtpService,none,Implemented; untested
+BR-05,FR-5.3,US-043,US-043.AC-1; US-043.AC-2,com.example.demo.controller.PasswordResetController; com.example.demo.service.OtpService,none,Implemented; untested
+BR-05,FR-5.3,US-044,US-044.AC-1,com.example.demo.controller.PasswordResetController,none,Not built
