@@ -39,6 +39,8 @@ public class SecurityConfig {
                                                                 "/forgot-password", "/verify-otp", "/reset-password", "/api/health")
                                                 .permitAll()
 
+                                                .requestMatchers("/admin", "/admin/**").hasRole("ADMIN")
+                                                .requestMatchers("/approver_dashboard", "/decision").hasRole("APPROVER")
                                                 .requestMatchers("/manager_dashboard", "/manager/**").hasRole("MANAGER")
                                                 .anyRequest().authenticated())
                                 .formLogin(form -> form
