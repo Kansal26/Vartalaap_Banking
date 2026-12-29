@@ -87,6 +87,10 @@ When users are created or passwords are reset, credentials and OTPs are dispatch
 
 ## Architecture and Diagrams
 
+### Maker-Checker Approval Workflow (Lucidchart)
+
+![Vartalaap Banking Maker-Checker Approval Workflow](docs/diagrams/vartalaap_approval_workflow_lucidchart.jpg)
+
 ### System Architecture
 
 The application is built on a layered architecture utilizing Spring Boot, Spring Security, Spring Data JPA, and Thymeleaf.
